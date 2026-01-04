@@ -1,0 +1,12 @@
+1.	Start the program.
+2.	Include required header files such as <stdio.h>, <time.h>, and other system-specific headers if needed.
+3.	Declare a variable of type time_t to store the current system time.
+4.	Create an infinite loop to continuously update and display the time.
+5.	Inside the loop, use the time() function to obtain the current system time and store it in the time_t variable.
+6.	Convert the raw system time into a human-readable format using the localtime() function, which returns a pointer to a struct tm.
+7.	Clear the console screen using a system command (e.g., system("cls") on Windows or system("clear") on Linux).
+8.	Extract the required time components—hours, minutes, seconds—and date components—day, month, and year—from the struct tm structure.
+9.	Display the formatted date and time in digital clock format (HH:MM:SS and DD-MM-YYYY).
+10.	Introduce a one-second delay using Sleep(1000).
+11.	Repeat the loop to continuously update and refresh the clock every second.
+12.	End.
